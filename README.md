@@ -57,7 +57,7 @@ OK
 
 ## SHA256 of committed data slices
 ```
-e6161797bf364bc1a6927ea527e909abad3bf29df6c6791c23b757267dd62687  data/cxr_slice_features.csv
+fde2973367e7a1cc5f35cdf1a67c6097a93dde3a55e2dc099174677ceff0ba8d  data/cxr_slice_features.csv
 3655301718fd788ca60673ffd070cfe297963d8274e2f22d47fbb0806d3ff98b  data/hotel_slice.csv
 d7fb5b401e9dc3243e69c39e41b6d00764bbf73b5d171e31c4447aec33105950  data/telco_slice.csv
 ```

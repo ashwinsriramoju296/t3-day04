@@ -45,7 +45,7 @@ Python 3.12, standard library only. No install step.
 ```
 $ python3 -m unittest discover -s tests -t . 
 ----------------------------------------------------------------------
-Ran 18 tests in 0.026s
+Ran 18 tests in 0.017s
 
 OK
 ```
@@ -57,9 +57,9 @@ OK
 
 ## SHA256 of committed data slices
 ```
-fde2973367e7a1cc5f35cdf1a67c6097a93dde3a55e2dc099174677ceff0ba8d  data/cxr_slice_features.csv
-3822ddfe4c66a29c46d36d0436afebf9b184f8909f003e1c86c3b6160613de21  data/hotel_slice.csv
-5cccfb7a97b0b1521265b41c900c67f743a2049b2b44a2bd5f6c1394675ab418  data/telco_slice.csv
+e6161797bf364bc1a6927ea527e909abad3bf29df6c6791c23b757267dd62687  data/cxr_slice_features.csv
+3655301718fd788ca60673ffd070cfe297963d8274e2f22d47fbb0806d3ff98b  data/hotel_slice.csv
+d7fb5b401e9dc3243e69c39e41b6d00764bbf73b5d171e31c4447aec33105950  data/telco_slice.csv
 ```
 
 ## BLOCKED-TOOL
